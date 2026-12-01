@@ -161,7 +161,7 @@ int _main(struct thread *td) {
     mmap_patch();
   }
 
-  if (config.block_updates) {
+  if (config.block_updates && !config.nobd_patches) {
     printf_debug("Blocking updates...\n");
     block_updates();
   }
