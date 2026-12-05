@@ -89,8 +89,8 @@ const struct kpayload_offsets offsets_1404 PAYLOAD_RDATA = {
   .remote_play_menu_patch                                    = 0x00EC8BE2, // system_ex\app\NPXS20001\psm\Application\app.exe.sprx
 
   // SceRemotePlay patches - remote play patches - system\vsh\app\NPXS21006
-  .SceRemotePlay_patch1                                      = 0xDEADC0DE,
-  .SceRemotePlay_patch2                                      = 0xDEADC0DE,
+  .SceRemotePlay_patch1                                      = 0x000ED1F5,
+  .SceRemotePlay_patch2                                      = 0x000ED210,
 
   // SceShellCore patches - call sceKernelIsGenuineCEX
   .sceKernelIsGenuineCEX_patch1    = 0x0016F5A4,
@@ -133,8 +133,8 @@ const struct kpayload_offsets offsets_1404 PAYLOAD_RDATA = {
   .disable_screenshot_patch        = 0x000D2216,
 
   // Process structure offsets
-  .proc_p_comm_offset = 0x00000454,
-  .proc_path_offset   = 0x00000474,
+  .proc_p_comm_offset = 0x454,
+  .proc_path_offset   = 0x474,
 };
 
 // clang-format on
