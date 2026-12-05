@@ -61,6 +61,7 @@
 #include "offsets/1352.h"
 #include "offsets/1400.h"
 #include "offsets/1402.h"
+#include "offsets/1404.h"
 
 // clang-format on
 
@@ -176,6 +177,8 @@ PAYLOAD_CODE const struct kpayload_offsets *get_offsets_for_fw(uint16_t fw_versi
     return &offsets_1400;
   case 1402:
     return &offsets_1402;
+  case 1404:
+    return &offsets_1404;
   default:
     return NULL;
   }
